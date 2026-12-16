@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{meta_title}}</title>
+<meta name="description" content="{{meta_desc}}">
+<link rel="canonical" href="{{url}}">
+<link rel="alternate" hreflang="tr" href="https://www.berwise.com.tr/">
+<link rel="alternate" hreflang="en" href="https://www.berwise.com.tr/en/">
+<link rel="alternate" hreflang="x-default" href="https://www.berwise.com.tr/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Berwise">
+<meta property="og:title" content="{{meta_title}}">
+<meta property="og:description" content="{{meta_desc}}">
+<meta property="og:url" content="{{url}}">
+<meta property="og:locale" content="{{og_locale}}">
+<meta name="theme-color" content="#FF6A00">
+<link rel="icon" href="{{base}}favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{base}}apple-touch-icon.png">
+<link rel="preload" href="{{base}}assets/fonts/lexend-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{base}}assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{base}}assets/css/style.css?v={{version}}">
+<script defer src="{{base}}assets/js/main.js?v={{version}}"></script>
+</head>
+<body>
+<a class="skip" href="#main">{{skip}}</a>
+
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="brand" href="{{home}}" aria-label="Berwise">
+      <img src="{{base}}assets/img/logo.svg" alt="Berwise – Paperwork Partner" width="200" height="56">
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="menu-bars" aria-hidden="true"></span><span class="sr-only">{{menu}}</span>
+    </button>
+    <nav class="site-nav" id="site-nav">
+      <ul>
+        <li><a href="#hizmetler">{{nav.services}}</a></li>
+        <li><a href="#surec">{{nav.process}}</a></li>
+        <li><a href="#sektorler">{{nav.sectors}}</a></li>
+        <li><a href="#hakkimizda">{{nav.about}}</a></li>
+      </ul>
+      <div class="nav-actions">
+        <div class="lang" role="group" aria-label="{{lang_label}}">{{lang_switch}}</div>
+        <a class="btn btn-primary btn-sm" href="#iletisim">{{nav.contact}}</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="node" aria-hidden="true"></span>{{hero.eyebrow}}</p>
+      <h1>{{hero.title}}</h1>
+      <p class="lead">{{hero.lead}}</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#iletisim">{{hero.cta1}}</a>
+        <a class="btn btn-ghost" href="#hizmetler">{{hero.cta2}}</a>
+      </div>
+      <ul class="hero-points">{{hero_points}}</ul>
+    </div>
+    <div class="hero-visual">
+{{diagram_svg}}
+    </div>
+  </div>
+</section>
+
+<section class="section" id="hizmetler">
+  <div class="container">
+    <header class="section-head">
+      <p class="eyebrow"><span class="node" aria-hidden="true"></span>{{services.eyebrow}}</p>
+      <h2>{{services.title}}</h2>
+      <p class="section-intro">{{services.intro}}</p>
+    </header>
+    <div class="cards">{{service_cards}}</div>
+  </div>
+</section>
+
+<section class="section section-dark" id="surec">
+  <div class="container">
+    <header class="section-head">
+      <p class="eyebrow"><span class="node" aria-hidden="true"></span>{{process.eyebrow}}</p>
+      <h2>{{process.title}}</h2>
+      <p class="section-intro">{{process.intro}}</p>
+    </header>
+    <ol class="steps">{{process_steps}}</ol>
+  </div>
+</section>
+
+<section class="section section-warm" id="sektorler">
+  <div class="container split">
+    <div>
+      <p class="eyebrow"><span class="node" aria-hidden="true"></span>{{sectors.eyebrow}}</p>
+      <h2>{{sectors.title}}</h2>
+      <p class="section-intro">{{sectors.text}}</p>
+      <ul class="chips">{{sector_chips}}</ul>
+    </div>
+    <div class="examples">
+      <h3>{{sectors.examples_title}}</h3>
+      <ul class="trace-list">{{sector_examples}}</ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="hakkimizda">
+  <div class="container split split-about">
+    <div>
+      <p class="eyebrow"><span class="node" aria-hidden="true"></span>{{about.eyebrow}}</p>
+      <h2>{{about.title}}</h2>
+      <p class="section-intro">{{about.p1}}</p>
+      <p class="section-intro">{{about.p2}}</p>
+    </div>
+    <ul class="values">{{about_values}}</ul>
+  </div>
+</section>
+
+<section class="section section-contact" id="iletisim">
+  <div class="container">
+    <div class="contact-card">
+      <div class="contact-copy">
+        <p class="eyebrow eyebrow-light"><span class="node" aria-hidden="true"></span>{{contact.eyebrow}}</p>
+        <h2>{{contact.title}}</h2>
+        <p>{{contact.text}}</p>
+      </div>
+      <!-- İletişim bilgileri hazır olunca "Yakında" yazan yerleri doldurun. -->
+      <dl class="contact-list">
+        <div><dt>{{icon_mail}}{{contact.email}}</dt><dd class="muted">{{contact.soon}}</dd></div>
+        <div><dt>{{icon_phone}}{{contact.phone}}</dt><dd class="muted">{{contact.soon}}</dd></div>
+        <div><dt>{{icon_pin}}{{contact.address}}</dt><dd class="muted">{{contact.soon}}</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <img src="{{base}}assets/img/logo-white.svg" alt="Berwise – Paperwork Partner" width="190" height="53" loading="lazy">
+      <p>{{footer.tagline}}</p>
+    </div>
+    <div>
+      <h3>{{footer.pages}}</h3>
+      <ul>
+        <li><a href="#hizmetler">{{nav.services}}</a></li>
+        <li><a href="#surec">{{nav.process}}</a></li>
+        <li><a href="#sektorler">{{nav.sectors}}</a></li>
+        <li><a href="#hakkimizda">{{nav.about}}</a></li>
+        <li><a href="#iletisim">{{nav.contact}}</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>{{footer.company}}</h3>
+      <p>{{footer.legal_name}}</p>
+      <p>{{footer.tax}}</p>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>{{footer.rights}}</p>
+    <p>{{footer.tm}}</p>
+  </div>
+</footer>
+</body>
+</html>

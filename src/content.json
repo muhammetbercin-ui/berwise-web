@@ -1,0 +1,202 @@
+{
+  "tr": {
+    "lang": "tr",
+    "base": "",
+    "url": "https://www.berwise.com.tr/",
+    "meta_title": "Berwise | Paperwork Çözüm Ortağı – BPM Proje Geliştirme",
+    "meta_desc": "Berwise, Paperwork platformunu kullanan kurumlar için süreç analizi, akış ve form geliştirme, entegrasyon ve raporlama hizmetleri sunan Paperwork çözüm ortağıdır.",
+    "og_locale": "tr_TR",
+    "skip": "İçeriğe geç",
+    "menu": "Menü",
+    "nav": {
+      "services": "Hizmetler",
+      "process": "Nasıl Çalışırız",
+      "sectors": "Sektörler",
+      "about": "Hakkımızda",
+      "contact": "İletişim"
+    },
+    "lang_label": "Dil seçimi",
+    "hero": {
+      "eyebrow": "Paperwork Çözüm Ortağı",
+      "title": "İş süreçlerinizi <span class=\"grad\">Paperwork</span> ile uçtan uca dijitalleştiriyoruz.",
+      "lead": "Paperwork'ü tercih eden kurumlar için BPM projeleri geliştiriyoruz. Süreçlerinizi analiz ediyor, akışları ve formları tasarlıyor, mevcut sistemlerinizle entegre ediyor ve canlıya alıyoruz.",
+      "cta1": "Projenizi konuşalım",
+      "cta2": "Hizmetlerimiz",
+      "points": ["Analizden canlıya tek ekip", "Her sektörden süreçler", "Paperwork'e özel uzmanlık"]
+    },
+    "diagram": {
+      "alt": "Örnek bir onay süreci: talep, yönetici onayı, limit kontrolü, finans onayı ve tamamlanma adımları.",
+      "title": "Satın Alma Talebi",
+      "start": "Talep",
+      "task1": "Yönetici Onayı",
+      "gateway": "Limit aşıldı mı?",
+      "yes": "Evet",
+      "no": "Hayır",
+      "task2": "Finans Onayı",
+      "end": "Tamamlandı",
+      "chip_title": "Onaylandı",
+      "chip_sub": "Talep #1024 · az önce"
+    },
+    "services": {
+      "eyebrow": "Hizmetler",
+      "title": "Paperwork projenizin her adımında yanınızdayız",
+      "intro": "Bir sürecin fikir aşamasından üretimde sorunsuz çalışmasına kadar gereken tüm işleri tek elden yürütüyoruz.",
+      "items": [
+        {"icon": "analysis", "title": "Süreç Analizi ve Modelleme", "text": "Mevcut iş akışlarınızı birlikte haritalıyor; darboğazları, gereksiz adımları ve otomasyon fırsatlarını ortaya çıkarıyoruz."},
+        {"icon": "flow", "title": "Akış Geliştirme", "text": "Onay zincirleri, koşullu yönlendirmeler, vekâlet ve süre (SLA) kurallarıyla süreçlerinizi Paperwork üzerinde kuruyoruz."},
+        {"icon": "form", "title": "Form ve Ekran Tasarımı", "text": "Doğrulama kuralları olan, kullanımı kolay e-formlar ve kullanıcılarınızın her gün rahatça çalışacağı ekranlar tasarlıyoruz."},
+        {"icon": "plug", "title": "Sistem Entegrasyonları", "text": "ERP, muhasebe, İK ve diğer kurumsal sistemlerinizle veri alışverişini web servisleri ve veritabanı bağlantılarıyla sağlıyoruz."},
+        {"icon": "chart", "title": "Raporlama ve Panolar", "text": "Bekleyen işleri, süreç sürelerini ve performansı yöneticilerinizin tek bakışta görebileceği rapor ve panolara dönüştürüyoruz."},
+        {"icon": "support", "title": "Eğitim ve Destek", "text": "Kullanıcı ve yönetici eğitimleriyle devreye alıyor; canlı sonrası destek ve iyileştirmelerle yanınızda kalıyoruz."}
+      ]
+    },
+    "process": {
+      "eyebrow": "Nasıl Çalışırız",
+      "title": "Net adımlar, ölçülebilir sonuçlar",
+      "intro": "Her projede aynı disiplinle ilerliyor, her aşamanın sonunda somut bir çıktı teslim ediyoruz.",
+      "steps": [
+        {"title": "Keşif", "text": "İş birimlerinizle görüşerek mevcut süreci, kuralları ve beklentileri netleştiriyoruz."},
+        {"title": "Tasarım", "text": "Akış modelini, form ekranlarını ve yetki yapısını birlikte tasarlayıp onayınıza sunuyoruz."},
+        {"title": "Geliştirme ve Test", "text": "Süreci Paperwork üzerinde geliştiriyor, entegrasyonları kuruyor ve gerçek senaryolarla test ediyoruz."},
+        {"title": "Canlıya Alma ve Destek", "text": "Eğitimlerle devreye alıyor, canlı sonrası izleme ve iyileştirmeyle süreci olgunlaştırıyoruz."}
+      ]
+    },
+    "sectors": {
+      "eyebrow": "Sektörler",
+      "title": "Sektör fark etmeksizin, süreç odaklı",
+      "text": "Onay, talep ve doküman akışı olan her kurum süreç yönetiminden fayda sağlar. Finanstan üretime, kamudan perakendeye farklı ölçekteki kurumlar için çözüm geliştiriyoruz.",
+      "items": ["Finans ve Bankacılık", "Sigorta", "Üretim ve Sanayi", "Perakende", "Lojistik", "Enerji", "Sağlık", "Kamu", "İnşaat", "Holding ve Hizmet"],
+      "examples_title": "Örnek süreçler",
+      "examples": ["Satın alma ve tedarik onayları", "Sözleşme yönetimi", "Fatura ve ödeme onayı", "İzin, masraf ve avans talepleri", "Müşteri talep ve şikâyet yönetimi", "Doküman ve evrak yönetimi", "İşe alım ve personel süreçleri", "Kalite ve denetim süreçleri"]
+    },
+    "about": {
+      "eyebrow": "Hakkımızda",
+      "title": "Paperwork'ü yakından tanıyan bir çözüm ortağı",
+      "p1": "Berwise Yazılım ve Danışmanlık, Paperwork platformu üzerinde kurumlara özel süreç çözümleri geliştirmek için kuruldu. Platformun yeteneklerini derinlemesine bilen bir ekip olarak, ihtiyacınızı en doğru Paperwork kurgusuna dönüştürüyoruz.",
+      "p2": "Amacımız; kâğıtla, e-postayla ya da dağınık tablolarla yürüyen işleri izlenebilir, ölçülebilir ve hızlı dijital süreçlere taşımak.",
+      "values": [
+        {"icon": "eye", "title": "Şeffaflık", "text": "Her aşamada neyi, neden yaptığımızı açıkça paylaşırız."},
+        {"icon": "shield", "title": "Kalite", "text": "Her akışı gerçek senaryolarla test ederek teslim ederiz."},
+        {"icon": "loop", "title": "Süreklilik", "text": "Canlıya alma sonrasında da destek ve iyileştirmeyle yanınızdayız."}
+      ]
+    },
+    "contact": {
+      "eyebrow": "İletişim",
+      "title": "Projenizi konuşalım",
+      "text": "Süreçlerinizi Paperwork ile dijitalleştirmek için bize ulaşın. İhtiyacınızı dinleyip size uygun yol haritasını birlikte çıkaralım.",
+      "email": "E-posta",
+      "phone": "Telefon",
+      "address": "Adres",
+      "soon": "Yakında"
+    },
+    "footer": {
+      "tagline": "Paperwork ile süreç dijitalleşmesi.",
+      "pages": "Sayfalar",
+      "company": "Şirket",
+      "legal_name": "Berwise Yazılım ve Danışmanlık Limited Şirketi",
+      "tax": "Beykoz Vergi Dairesi · VKN 1660934454",
+      "rights": "© 2026 Berwise. Tüm hakları saklıdır.",
+      "tm": "Paperwork adı ve logosu ilgili hak sahibine aittir."
+    }
+  },
+  "en": {
+    "lang": "en",
+    "base": "../",
+    "url": "https://www.berwise.com.tr/en/",
+    "meta_title": "Berwise | Paperwork Solution Partner – BPM Project Delivery",
+    "meta_desc": "Berwise is a Paperwork solution partner delivering process analysis, workflow and form development, integrations and reporting for organisations running on the Paperwork platform.",
+    "og_locale": "en_US",
+    "skip": "Skip to content",
+    "menu": "Menu",
+    "nav": {
+      "services": "Services",
+      "process": "How We Work",
+      "sectors": "Industries",
+      "about": "About",
+      "contact": "Contact"
+    },
+    "lang_label": "Language",
+    "hero": {
+      "eyebrow": "Paperwork Solution Partner",
+      "title": "We digitise your business processes end to end with <span class=\"grad\">Paperwork</span>.",
+      "lead": "We deliver BPM projects for organisations that run on Paperwork. We analyse your processes, design the workflows and forms, integrate them with your existing systems and take them live.",
+      "cta1": "Let's talk about your project",
+      "cta2": "Our services",
+      "points": ["One team from analysis to go-live", "Processes from every industry", "Dedicated Paperwork expertise"]
+    },
+    "diagram": {
+      "alt": "A sample approval process: request, manager approval, limit check, finance approval and completion.",
+      "title": "Purchase Request",
+      "start": "Request",
+      "task1": "Manager Approval",
+      "gateway": "Over the limit?",
+      "yes": "Yes",
+      "no": "No",
+      "task2": "Finance Approval",
+      "end": "Completed",
+      "chip_title": "Approved",
+      "chip_sub": "Request #1024 · just now"
+    },
+    "services": {
+      "eyebrow": "Services",
+      "title": "With you at every step of your Paperwork project",
+      "intro": "We handle everything a process needs, from the first idea to running smoothly in production.",
+      "items": [
+        {"icon": "analysis", "title": "Process Analysis and Modelling", "text": "We map your current workflows with you and uncover bottlenecks, redundant steps and automation opportunities."},
+        {"icon": "flow", "title": "Workflow Development", "text": "We build your processes on Paperwork with approval chains, conditional routing, delegation and SLA rules."},
+        {"icon": "form", "title": "Form and Screen Design", "text": "We design easy-to-use e-forms with validation rules and screens your users will be comfortable working in every day."},
+        {"icon": "plug", "title": "System Integrations", "text": "We connect your ERP, accounting, HR and other enterprise systems through web services and database integrations."},
+        {"icon": "chart", "title": "Reporting and Dashboards", "text": "We turn pending work, cycle times and performance into reports and dashboards your managers can read at a glance."},
+        {"icon": "support", "title": "Training and Support", "text": "We roll out with user and administrator training, and stay with you after go-live with support and improvements."}
+      ]
+    },
+    "process": {
+      "eyebrow": "How We Work",
+      "title": "Clear steps, measurable results",
+      "intro": "Every project follows the same discipline, and every phase ends with a concrete deliverable.",
+      "steps": [
+        {"title": "Discovery", "text": "We meet your business units to clarify the current process, its rules and your expectations."},
+        {"title": "Design", "text": "We design the workflow model, form screens and permission structure together and submit them for your approval."},
+        {"title": "Build and Test", "text": "We build the process on Paperwork, set up the integrations and test them with real-world scenarios."},
+        {"title": "Go-Live and Support", "text": "We roll out with training, then mature the process through post-launch monitoring and improvement."}
+      ]
+    },
+    "sectors": {
+      "eyebrow": "Industries",
+      "title": "Any industry, always process-driven",
+      "text": "Every organisation with approvals, requests and document flows benefits from process management. We build solutions for organisations of every size, from finance to manufacturing and from the public sector to retail.",
+      "items": ["Finance and Banking", "Insurance", "Manufacturing", "Retail", "Logistics", "Energy", "Healthcare", "Public Sector", "Construction", "Holdings and Services"],
+      "examples_title": "Example processes",
+      "examples": ["Purchasing and procurement approvals", "Contract management", "Invoice and payment approval", "Leave, expense and advance requests", "Customer request and complaint handling", "Document and records management", "Recruitment and HR processes", "Quality and audit processes"]
+    },
+    "about": {
+      "eyebrow": "About",
+      "title": "A solution partner that knows Paperwork inside out",
+      "p1": "Berwise Software and Consulting was founded to build tailored process solutions on the Paperwork platform. As a team with in-depth knowledge of the platform, we turn your needs into the right Paperwork design.",
+      "p2": "Our goal is to move work that runs on paper, email or scattered spreadsheets into traceable, measurable and fast digital processes.",
+      "values": [
+        {"icon": "eye", "title": "Transparency", "text": "At every stage we openly share what we are doing and why."},
+        {"icon": "shield", "title": "Quality", "text": "We test every workflow against real-world scenarios before delivery."},
+        {"icon": "loop", "title": "Continuity", "text": "After go-live we stay with you through support and improvements."}
+      ]
+    },
+    "contact": {
+      "eyebrow": "Contact",
+      "title": "Let's talk about your project",
+      "text": "Get in touch to digitise your processes with Paperwork. We will listen to your needs and map out the right roadmap together.",
+      "email": "Email",
+      "phone": "Phone",
+      "address": "Address",
+      "soon": "Coming soon"
+    },
+    "footer": {
+      "tagline": "Process digitalisation with Paperwork.",
+      "pages": "Pages",
+      "company": "Company",
+      "legal_name": "Berwise Yazılım ve Danışmanlık Limited Şirketi",
+      "tax": "Beykoz Tax Office · Tax ID 1660934454",
+      "rights": "© 2026 Berwise. All rights reserved.",
+      "tm": "The Paperwork name and logo belong to their respective owner."
+    }
+  }
+}
